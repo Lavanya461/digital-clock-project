@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:orange
+}
+
+.clock-container {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#time {
+  font-size: 48px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+#date {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+#toggle-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2a5298;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#toggle-btn:hover {
+  background: #1e3c72;
+}
